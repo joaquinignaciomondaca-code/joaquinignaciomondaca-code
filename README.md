@@ -1,4 +1,4 @@
-# Joaquín Mondaca
+# Joaquín Mondaca Parada
 
 **Ingeniero Comercial | Data Analytics · Automatización · Inteligencia Artificial**  
 Santiago, Chile
