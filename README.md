@@ -38,13 +38,17 @@ I am currently looking for junior opportunities in **Data Analytics, Data Scienc
 
 ### Sistema de Información Financiera de Chile (SIF)
 
-MVP que busca centralizar, normalizar y documentar datos relevantes de distintas industrias financieras provenientes de fuentes oficiales. Facilita la consulta de información, la creación de indicadores y el desarrollo de análisis comparativos.
+Plataforma que reúne, valida y publica los archivos y series que bancos, aseguradoras, fondos mutuos, fondos de inversión, AGF, corredoras y otros sectores reportan a la CMF, al Banco Central de Chile y a la Superintendencia de Pensiones, consultables con SQL directamente desde el navegador.
+
+**En números:** 90 objetos · 15 sectores · más de 20 millones de filas · toda la serie disponible de la fuente primaria · 159 consultas SQL listas para usar · 22 workflows de GitHub Actions mantienen el sistema actualizado.
 
 **Trabajo realizado:**
 - Diseño de procesos reproducibles de extracción, validación, transformación y actualización de datos.
 - Integración de información pública proveniente de organismos como la CMF y el Banco Central de Chile.
-- Estructuración de datos para consultas SQL directamente desde el navegador.
-- Controles de calidad, trazabilidad de fuentes y documentación para facilitar la reutilización de la información.
+- Consulta SQL en el navegador (DuckDB-Wasm sobre Parquet), sin backend propio.
+- Controles de calidad automatizados en CI: cuadratura contable por entidad y periodo, verificación de claves primarias, hashes de integridad y auditorías de datos, interfaz y privacidad.
+- Trazabilidad de fuentes y documentación por objeto (esquema, periodo, unidad y procedencia).
+- SDK de Python y servidor MCP para consumir los datos programáticamente.
 
 **Tecnologías:** Python · SQL · DuckDB · Parquet · ETL · GitHub Actions · JavaScript
 
@@ -54,7 +58,7 @@ MVP que busca centralizar, normalizar y documentar datos relevantes de distintas
 
 ### Pronóstico jerárquico de demanda intermitente en retail
 
-Memoria de título orientada a predecir la demanda de una empresa de retail de moda femenina. El proyecto compara modelos estadísticos, de series temporales y de machine learning, con validación fuera de muestra y análisis de desempeño en distintos niveles de agregación.
+Memoria de título orientada a predecir la demanda de una empresa de retail de moda femenina. El proyecto compara modelos estadísticos, de series temporales y de machine learning —incluido un ensamble ES-GBM— con validación fuera de muestra y análisis de desempeño en distintos niveles de agregación. Los benchmarks se reproducen con un único script (`run_all_benchmarks.py`).
 
 **Trabajo realizado:**
 - Preparación y análisis de datos de demanda intermitente.
@@ -96,6 +100,14 @@ Memoria de título orientada a predecir la demanda de una empresa de retail de m
 - **Análisis y visualización:** Excel avanzado, Power BI, indicadores y reportería.
 - **Modelamiento:** modelos predictivos, ensambles y series temporales.
 - **Automatización e IA:** agentes de desarrollo, modelos mediante API y procesamiento de información semiestructurada o no estructurada.
+
+Lenguajes medidos por GitHub en mis repositorios públicos:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=joaquinignaciomondaca-code&langs_count=6&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=joaquinignaciomondaca-code&langs_count=6&layout=compact&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=57606a">
+  <img alt="Lenguajes más usados en mis repositorios" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaquinignaciomondaca-code&langs_count=6&layout=compact&hide_border=true">
+</picture>
 
 ## Formación
 
