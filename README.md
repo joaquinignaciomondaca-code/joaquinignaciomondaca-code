@@ -40,7 +40,7 @@ I am currently looking for junior opportunities in **Data Analytics, Data Scienc
 
 Plataforma que reúne, valida y publica los archivos y series que bancos, aseguradoras, fondos mutuos, fondos de inversión, AGF, corredoras y otros sectores reportan a la CMF, al Banco Central de Chile y a la Superintendencia de Pensiones, consultables con SQL directamente desde el navegador.
 
-**En números:** 90 objetos · 15 sectores · más de 20 millones de filas · enero 2001 → hoy · 159 consultas SQL listas para usar · 22 workflows de GitHub Actions mantienen el sistema actualizado.
+**En números:** 90 objetos · 15 sectores · más de 20 millones de filas · toda la serie disponible de la fuente primaria · 159 consultas SQL listas para usar · 22 workflows de GitHub Actions mantienen el sistema actualizado.
 
 **Trabajo realizado:**
 - Diseño de procesos reproducibles de extracción, validación, transformación y actualización de datos.
@@ -100,6 +100,14 @@ Memoria de título orientada a predecir la demanda de una empresa de retail de m
 - **Análisis y visualización:** Excel avanzado, Power BI, indicadores y reportería.
 - **Modelamiento:** modelos predictivos, ensambles y series temporales.
 - **Automatización e IA:** agentes de desarrollo, modelos mediante API y procesamiento de información semiestructurada o no estructurada.
+
+Lenguajes medidos por GitHub en mis repositorios públicos:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=joaquinignaciomondaca-code&langs_count=6&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=joaquinignaciomondaca-code&langs_count=6&layout=compact&hide_border=true&bg_color=ffffff&title_color=1f2328&text_color=57606a">
+  <img alt="Lenguajes más usados en mis repositorios" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaquinignaciomondaca-code&langs_count=6&layout=compact&hide_border=true">
+</picture>
 
 ## Formación
 
